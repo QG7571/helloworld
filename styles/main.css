@@ -1,6 +1,26 @@
+* {
+    margin: 3;
+}
+
+html{
+   background-color: midnightblue; 
+}
+
 body {
     background-color: deepskyblue;
-    color: lime;
-    font-family:fantasy;
+    color: #00ff00;
+    font-family:cursive;
     text-align: center;
+    max-width: 850px;
+    height: 100vh;
+    margin: 0 auto;
+    ;
+}
+
+h1{
+    padding: 30px;
+}
+
+img{
+    max-width: 500px;
 }
